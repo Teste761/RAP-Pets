@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Binding Animal'
+define service ZUI_ANIMAL_FBS {
+  expose ZC_ANIMAL_FBS;
+}
